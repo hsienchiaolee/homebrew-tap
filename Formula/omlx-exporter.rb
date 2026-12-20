@@ -16,7 +16,7 @@ class OmlxExporter < Formula
     run opt_bin/"omlx-exporter"
     keep_alive true
     log_path "~/Library/Logs/omlx-exporter.log"
-    error_path "~/Library/Logs/omlx-exporter.log"
+    error_log_path "~/Library/Logs/omlx-exporter.log"
   end
 
   test do
