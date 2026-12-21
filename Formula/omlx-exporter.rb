@@ -9,7 +9,7 @@ class OmlxExporter < Formula
   depends_on "go" => :build
 
   def install
-    system "go", "build", *std_go_args(ldflags: "-s -w -X main.build=#{version}"), "."
+    system "go", "build", *std_go_args(ldflags: "-s -w -X main.build=#{version} -X main.version=#{version}"), "."
   end
 
   service do
