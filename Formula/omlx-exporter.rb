@@ -1,8 +1,8 @@
 class OmlxExporter < Formula
   desc "Prometheus exporter for oMLX, a local LLM server on Apple Silicon"
   homepage "https://github.com/hsienchiaolee/omlx-exporter"
-  url "https://github.com/hsienchiaolee/omlx-exporter/archive/refs/tags/v0.3.6.tar.gz"
-  sha256 "b36c8767b2589054a59d1133b406c25768f66398caa28e772d2011667116e2c0"
+  url "https://github.com/hsienchiaolee/omlx-exporter/archive/refs/tags/v0.4.0.tar.gz"
+  sha256 "91c605c902967bec011e6ff363d60dcd5b355fb2a69de2bb1569f23db8240021"
   license "MIT"
   head "https://github.com/hsienchiaolee/omlx-exporter.git", branch: "main"
 
